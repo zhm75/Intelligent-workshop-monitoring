@@ -1,0 +1,107 @@
+/* 基础重置 - 由 globals.css 处理主要样式 */
+@import './globals.css';
+
+/* 额外的工具类 */
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mb-4 { margin-bottom: var(--space-4); }
+.mt-4 { margin-top: var(--space-4); }
+
+.h-full { height: 100%; }
+.w-full { width: 100%; }
+
+/* Naive UI 深色主题覆盖 */
+:deep(.n-config-provider) {
+  --n-color: #1E293B;
+  --n-color-hover: #334155;
+}
+
+/* 表格深色主题 */
+:deep(.n-data-table) {
+  --n-th-color: #334155 !important;
+  --n-td-color: #1E293B !important;
+  --n-td-color-hover: #334155 !important;
+  --n-border-color: rgba(71, 85, 105, 0.4) !important;
+  --n-th-text-color: #F8FAFC !important;
+  --n-td-text-color: #CBD5E1 !important;
+}
+
+/* 输入框深色主题 */
+:deep(.n-input) {
+  --n-color: #1E293B !important;
+  --n-color-focus: #1E293B !important;
+  --n-border: 1px solid rgba(71, 85, 105, 0.5) !important;
+  --n-border-focus: 1px solid #3B82F6 !important;
+  --n-text-color: #F8FAFC !important;
+  --n-placeholder-color: #94A3B8 !important;
+}
+
+/* 选择器深色主题 */
+:deep(.n-select) {
+  --n-color: #1E293B !important;
+  --n-border: 1px solid rgba(71, 85, 105, 0.5) !important;
+}
+
+/* 按钮深色主题 */
+:deep(.n-button--primary-type) {
+  --n-color: #3B82F6 !important;
+  --n-color-hover: #60A5FA !important;
+}
+
+/* 标签深色主题 */
+:deep(.n-tag) {
+  --n-border: 1px solid transparent !important;
+}
+
+/* 卡片深色主题 */
+:deep(.n-card) {
+  --n-color: #1E293B !important;
+  --n-border-color: rgba(71, 85, 105, 0.4) !important;
+}
+
+/* 分页深色主题 */
+:deep(.n-pagination) {
+  --n-item-color: #1E293B !important;
+  --n-item-color-hover: #334155 !important;
+  --n-item-color-active: #3B82F6 !important;
+  --n-item-border: 1px solid rgba(71, 85, 105, 0.5) !important;
+  --n-item-text-color: #CBD5E1 !important;
+}
+
+/* 日期选择器深色主题 */
+:deep(.n-date-picker) {
+  --n-panel-color: #1E293B !important;
+}
+
+/* 标签页深色主题 */
+:deep(.n-tabs) {
+  --n-tab-text-color: #94A3B8 !important;
+  --n-tab-text-color-active: #60A5FA !important;
+  --n-bar-color: #3B82F6 !important;
+}
+
+/* 加载器深色主题 */
+:deep(.n-spin) {
+  --n-color: #3B82F6 !important;
+}
+
+/* 对话框深色主题 */
+:deep(.n-dialog) {
+  --n-color: #1E293B !important;
+  --n-border-color: rgba(71, 85, 105, 0.4) !important;
+}
+
+/* 消息深色主题 */
+:deep(.n-message) {
+  --n-color: #1E293B !important;
+}
